@@ -1,2 +1,1 @@
-# my-python-app
-Some description
+Readme content
